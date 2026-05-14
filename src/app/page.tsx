@@ -221,9 +221,9 @@ export default function LandingPage() {
       description="هل لديك استفسار أو طلب تموين؟ تواصل معنا مباشرة عبر القنوات المتاحة."
       buttons={[
         {
-          text: "اتصل بنا"},
+          text: "اتصل بنا الآن"},
         {
-          text: "احجز طلبك"}
+          text: "احجز وجبتك"}
       ]}
       background={{ variant: "sparkles-gradient" }}
       useInvertedBackground={false}
