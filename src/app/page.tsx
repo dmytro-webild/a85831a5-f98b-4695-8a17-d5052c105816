@@ -66,7 +66,7 @@ export default function LandingPage() {
           handle: "@sarah_foodie",
           testimonial: "أفضل فلافل تذوقتها في حياتي! طعم أصيل ومكونات طازجة جداً.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hand-holding-plate-with-food_23-2148814494.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hand-holding-plate-with-food_23-2148814494.jpg?_wi=1",
           imageAlt: "fresh gourmet falafel platter",
         },
         {
@@ -74,7 +74,7 @@ export default function LandingPage() {
           handle: "@khalid_eats",
           testimonial: "خدمة ممتازة وتجربة طعام لا تُنسى. أنصح الجميع بتجربة طبق الثمار.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/tomato-mushroom-soups-with-bread-cracker-herbs_114579-1557.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tomato-mushroom-soups-with-bread-cracker-herbs_114579-1557.jpg?_wi=1",
           imageAlt: "fresh gourmet falafel platter",
         },
         {
@@ -82,7 +82,7 @@ export default function LandingPage() {
           handle: "@leila_gourmet",
           testimonial: "الجودة والثبات في الطعم هما سر نجاح فلافل ثمار. خياري الأول دائماً.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-bread-hot-fresh-brown-wooden-desk_140725-25894.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-bread-hot-fresh-brown-wooden-desk_140725-25894.jpg?_wi=1",
           imageAlt: "fresh gourmet falafel platter",
         },
         {
@@ -90,7 +90,7 @@ export default function LandingPage() {
           handle: "@omar_chef",
           testimonial: "أحب اهتمامهم بأدق التفاصيل، من المكونات إلى التقديم.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/farmer-supplying-bio-shop-with-veggies_482257-81599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/farmer-supplying-bio-shop-with-veggies_482257-81599.jpg?_wi=1",
           imageAlt: "fresh gourmet falafel platter",
         },
         {
@@ -98,7 +98,7 @@ export default function LandingPage() {
           handle: "@mona_tastes",
           testimonial: "خدمة توصيل سريعة وطعام ساخن دائماً. شكراً فلافل ثمار!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/couple-enjoying-food-restaurant_23-2149269158.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/couple-enjoying-food-restaurant_23-2149269158.jpg?_wi=1",
           imageAlt: "fresh gourmet falafel platter",
         },
       ]}
@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "#menu",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-hand-holding-plate-with-food_23-2148814494.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-hand-holding-plate-with-food_23-2148814494.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/top-view-delicious-food-table-still-life_23-2150751960.jpg",
@@ -180,7 +180,7 @@ export default function LandingPage() {
           title: "عميل سعيد يومياً",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/tomato-mushroom-soups-with-bread-cracker-herbs_114579-1557.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/tomato-mushroom-soups-with-bread-cracker-herbs_114579-1557.jpg?_wi=2"
       mediaAnimation="slide-up"
       metricsAnimation="blur-reveal"
     />
@@ -201,7 +201,7 @@ export default function LandingPage() {
             "طازج",
             "يومي",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-bread-hot-fresh-brown-wooden-desk_140725-25894.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-baked-bread-hot-fresh-brown-wooden-desk_140725-25894.jpg?_wi=2",
         },
         {
           id: "2",
@@ -212,7 +212,7 @@ export default function LandingPage() {
             "طبيعي",
             "جودة",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/farmer-supplying-bio-shop-with-veggies_482257-81599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/farmer-supplying-bio-shop-with-veggies_482257-81599.jpg?_wi=2",
         },
         {
           id: "3",
@@ -223,7 +223,7 @@ export default function LandingPage() {
             "تقنية",
             "راحة",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/couple-enjoying-food-restaurant_23-2149269158.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/couple-enjoying-food-restaurant_23-2149269158.jpg?_wi=2",
         },
       ]}
       title="لماذا تختار ثمار؟"
